@@ -3,11 +3,13 @@
     "name": "spotify",
     "slug": "spotify",
     "version": "1.0.0",
+    "scheme": "spotifystats",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clumsy.spotify"
     },
     "android": {
       "adaptiveIcon": {
@@ -20,6 +22,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5c64cbbc-7471-47ff-8c69-667345e0234a"
+      }
     }
   }
 }
